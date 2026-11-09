@@ -11,4 +11,5 @@ vim.pack.add({
   gh("neovim/nvim-lspconfig"),
   gh("mason-org/mason.nvim"),
   gh("mason-org/mason-lspconfig.nvim"),
+  { src = gh("nvim-treesitter/nvim-treesitter"), version = "main" },
 })
