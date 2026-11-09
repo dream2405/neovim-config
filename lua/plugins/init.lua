@@ -8,4 +8,7 @@ vim.pack.add({
   gh("nvim-tree/nvim-web-devicons"),
   gh("akinsho/bufferline.nvim"),
   gh("nvim-lualine/lualine.nvim"),
+  gh("neovim/nvim-lspconfig"),
+  gh("mason-org/mason.nvim"),
+  gh("mason-org/mason-lspconfig.nvim"),
 })
