@@ -136,6 +136,10 @@ map("n", "<leader>un", function()
   Snacks.notifier.hide()
 end, { desc = "Dismiss Notifications" })
 
+map("n", "<leader>t", function()
+  Snacks.terminal()
+end, { desc = "Terminal" })
+
 map({ "n", "t" }, "<C-/>", function()
   Snacks.terminal()
 end, { desc = "Terminal" })

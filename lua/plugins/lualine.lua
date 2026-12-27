@@ -5,7 +5,7 @@ end
 
 lualine.setup({
   options = {
-    theme = "dracula",
+    theme = "auto",
     icons_enabled = true,
     globalstatus = true,
   },

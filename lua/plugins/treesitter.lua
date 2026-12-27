@@ -6,6 +6,7 @@ end
 local parsers = {
   "bash",
   "c",
+  "cpp",
   "diff",
   "json",
   "lua",

@@ -3,8 +3,10 @@ local function gh(repo)
 end
 
 vim.pack.add({
+  gh("folke/tokyonight.nvim"),
   gh("folke/snacks.nvim"),
   gh("nvim-mini/mini.icons"),
+  gh("nvim-mini/mini.pairs"),
   gh("nvim-tree/nvim-web-devicons"),
   gh("akinsho/bufferline.nvim"),
   gh("nvim-lualine/lualine.nvim"),
