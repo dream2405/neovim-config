@@ -15,7 +15,10 @@ Snacks.setup({
     replace_netrw = true,
   },
 
-  indent = { enabled = true },
+  indent = {
+    enabled = true,
+    animate = { enabled = false }, -- scope 애니메이션 끄기
+  },
   input = { enabled = true },
 
   notifier = {
